@@ -1,0 +1,68 @@
+{
+    "apis":[
+        {
+            "name":"Posts1 API",
+            "url":"https://jsonplaceholder.typicode.com/posts/1",
+            "method":"GET",
+            "expected_status":200,
+            "required_fields":[
+                "userId",
+                "id",
+                "title",
+                "body"
+                ],
+                "max_response_time":3
+        },
+        {
+            "name":"Posts2 API",
+            "url":"https://jsonplaceholder.typicode.com/users/1",
+            "method":"GET",
+            "expected_status":200,
+            "required_fields":[
+                "id",
+                "name",
+                "username",
+                "email"
+                ],
+                "max_response_time":3
+        },
+        {
+            "name":"Posts3 API",
+            "url":"https://jsonplaceholder.typicode.com/users/100",
+            "method":"GET",
+            "expected_status":200,
+            "required_fields":[
+                "id",
+                "name",
+                "username",
+                "email"
+                ],
+                "max_response_time":3
+        },
+        {
+            "name":"Posts4 API",
+            "url":"https://jsonplaceholder.typicode.com/users/100",
+            "method":"GET",
+            "expected_status":200,
+            "required_fields":[
+                "id",
+                "name",
+                "username",
+                "email"
+                ],
+                "max_response_time":3
+        },
+        {
+            "name":"Posts4 API",
+            "url":"https://jsonplaceholder.typicode.com/users/90",
+            "method":"GET",
+            "expected_status":200,
+            "required_fields":[
+                "id",
+                "name",
+                "username",
+                "email"
+                ],
+                "max_response_time":3
+        }]
+}
