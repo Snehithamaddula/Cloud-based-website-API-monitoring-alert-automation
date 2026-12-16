@@ -5,4 +5,8 @@ api-health-monitor/
 │   ├── __init__.py
 │   ├── monitor.py
 │   ├── dynamodb_incident_manager.py
-│   └── reporter.py     
+│   └── reporter.py  
+├── tests/
+├── main.py
+├── requirements.txt
+└──  README.md 
