@@ -1,0 +1,8 @@
+api-health-monitor/
+├── config/
+│   └── apis.json
+├── src/
+│   ├── __init__.py
+│   ├── monitor.py
+|   ├── dynamodb_incident_manager.py
+|   └── reporter.py    
